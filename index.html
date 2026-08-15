@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Неоновый помощник</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background">
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+    <div class="orb orb-three"></div>
+  </div>
+
+  <main class="container">
+    <section class="card" id="card">
+      <button id="soundToggle" class="sound-button" type="button">
+        🔇 Звук выкл
+      </button>
+
+      <button id="secretButton" class="secret-button" type="button" aria-label="Секретная кнопка"></button>
+      <div class="badge">Твой неоновый помощник</div>
+
+      <h1>Выбери режим</h1>
+
+      <div class="modes" id="modes">
+        <button class="mode-button active" data-mode="motivation">
+          Мотивация
+        </button>
+
+        <button class="mode-button" data-mode="focus">
+          Фокус
+        </button>
+
+        <button class="mode-button" data-mode="confidence">
+          Уверенность
+        </button>
+
+        <button class="mode-button" data-mode="calm">
+          Спокойствие
+        </button>
+
+        <button class="mode-button" data-mode="productivity">
+          Продуктивность
+        </button>
+
+        <button class="mode-button" data-mode="morning">
+          Старт дня
+        </button>
+
+        <button class="mode-button" data-mode="evening">
+          Вечерний настрой
+        </button>
+      </div>
+
+      <p id="phrase" class="phrase typing-done">
+        Выбери режим и нажми кнопку, чтобы получить фразу.
+      </p>
+
+      <button id="generateBtn" class="neon-button">
+        Сгенерировать фразу
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
